@@ -1,0 +1,32 @@
+[
+  {
+    "Author": "BuildBoard",
+    "Name": "FC Sync",
+    "InternalName": "FcSync",
+    "AssemblyVersion": "0.1.0.0",
+    "Description": "需要 Allagan Tools。只讀取部隊儲物櫃的內容並上傳到你設定的看板網址，不操作遊戲。\n\n設定：/fcsync url <看板網址>、/fcsync token <上傳權杖>。輸入 /fcsync 查看狀態。",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "free company",
+      "sync"
+    ],
+    "DalamudApiLevel": 13,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": -10,
+    "Punchline": "關閉部隊儲物櫃時，把看過的分頁上傳到潛艇工房看板。",
+    "AcceptsFeedback": true,
+    "TestingAssemblyVersion": "0.1.0.0",
+    "TestingDalamudApiLevel": 13,
+    "RepoUrl": "https://github.com/nickkao74/FFXIV-GuildSubmarine-BuildBoard-FcSync",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "LastUpdate": 1796055255,
+    "DownloadLinkInstall": "https://github.com/nickkao74/FFXIV-GuildSubmarine-BuildBoard-FcSync/releases/download/FcSync-v0.1.0.0/FcSync-0.1.0.0.zip",
+    "DownloadLinkTesting": "https://github.com/nickkao74/FFXIV-GuildSubmarine-BuildBoard-FcSync/releases/download/FcSync-v0.1.0.0/FcSync-0.1.0.0.zip",
+    "DownloadLinkUpdate": "https://github.com/nickkao74/FFXIV-GuildSubmarine-BuildBoard-FcSync/releases/download/FcSync-v0.1.0.0/FcSync-0.1.0.0.zip",
+    "Changelog": "第一版：關閉部隊儲物櫃時上傳看過的分頁。"
+  }
+]
